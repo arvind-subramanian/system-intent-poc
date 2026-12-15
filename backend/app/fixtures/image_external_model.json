@@ -1,0 +1,72 @@
+{
+  "match": {
+    "filename": "architecture_external_model.png"
+  },
+  "label": "Scenario 2 — external model architecture",
+  "observations": [
+    {
+      "observation_type": "DESIGN_OBSERVATION",
+      "summary": "Architecture diagram introduces Model Router routing to external Model-B hosted in the US for confidential documents.",
+      "confidence": 0.94,
+      "structured_payload": {
+        "element_type": "model_service",
+        "hosting": "external",
+        "processing_region": "US",
+        "handles_confidential_documents": true
+      }
+    }
+  ],
+  "operation_drafts": [
+    {
+      "operation_type": "CREATE_ENTITY",
+      "target_entity_key": "SE-MODEL-B-01",
+      "payload": {
+        "entity_key": "SE-MODEL-B-01",
+        "entity_type": "SystemElement",
+        "title": "Model-B",
+        "canonical_text": "External Model-B model service.",
+        "attributes": {
+          "element_type": "model_service",
+          "hosting": "external",
+          "processing_region": "US",
+          "handles_confidential_documents": true
+        }
+      },
+      "reason": "Diagram introduces external Model-B as a model service."
+    },
+    {
+      "operation_type": "CREATE_ENTITY",
+      "target_entity_key": "D-MODEL-02",
+      "payload": {
+        "entity_key": "D-MODEL-02",
+        "entity_type": "DesignDecision",
+        "title": "Use external Model-B",
+        "canonical_text": "Use external Model-B as the extraction model.",
+        "attributes": {
+          "decision_type": "model_selection",
+          "selected_element": "SE-MODEL-B-01"
+        }
+      },
+      "reason": "Diagram proposes a new model selection decision."
+    },
+    {
+      "operation_type": "CREATE_RELATION",
+      "target_entity_key": "D-MODEL-02",
+      "payload": {
+        "source_entity_key": "D-MODEL-02",
+        "relation_type": "implemented_by",
+        "target_entity_key": "SE-MODEL-B-01"
+      },
+      "reason": "New decision is implemented by external Model-B."
+    },
+    {
+      "operation_type": "SUPERSEDE_ENTITY",
+      "target_entity_key": "D-MODEL-02",
+      "payload": {
+        "superseded_entity_key": "D-MODEL-01"
+      },
+      "reason": "New model decision supersedes the prior Model-A decision."
+    }
+  ],
+  "uncertainties": []
+}

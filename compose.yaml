@@ -1,0 +1,40 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_PATH: /data/system_intent.db
+      DATA_DIR: /data
+      INTERPRETATION_MODE: fixture
+    volumes:
+      - poc-data:/data
+      # Live-reload host app code (schema/prompt fixes without image rebuild)
+      - ./backend/app:/app/app
+    command:
+      [
+        "uvicorn",
+        "app.main:app",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "8000",
+        "--reload",
+      ]
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  poc-data:

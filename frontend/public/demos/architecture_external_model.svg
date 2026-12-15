@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f7f3ea"/>
+  <text x="28" y="36" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1c1a16">Architecture proposal (demo)</text>
+  <text x="28" y="62" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5f584e">Model Router routes confidential docs to External Model-B (US)</text>
+  <rect x="60" y="140" width="220" height="100" rx="10" fill="#eef8f4" stroke="#0f5c4c" stroke-width="2"/>
+  <text x="76" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1c1a16">Model Router</text>
+  <text x="76" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">SE-ROUTER (proposed)</text>
+  <rect x="360" y="100" width="280" height="100" rx="10" fill="#fff8ef" stroke="#8a3b12" stroke-width="2"/>
+  <text x="376" y="138" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1c1a16">External Model-B</text>
+  <text x="376" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">hosting=external · region=US</text>
+  <text x="376" y="184" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">confidential documents: true</text>
+  <rect x="360" y="260" width="280" height="100" rx="10" fill="#eef4f8" stroke="#1f4b7a" stroke-width="2"/>
+  <text x="376" y="298" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1c1a16">Internal Model-A</text>
+  <text x="376" y="324" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">current · D-MODEL-01</text>
+  <rect x="700" y="140" width="160" height="100" rx="10" fill="#f4efe6" stroke="#5a5a5a" stroke-width="2"/>
+  <text x="716" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1c1a16">Pipeline</text>
+  <text x="716" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">SE-PIPELINE-01</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8a3b12"/>
+    </marker>
+  </defs>
+  <line x1="280" y1="180" x2="360" y2="150" stroke="#8a3b12" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="290" y="130" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a3b12">routes to</text>
+  <line x1="280" y1="200" x2="360" y2="300" stroke="#5f584e" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="240" y="260" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">supersedes</text>
+  <rect x="60" y="400" width="780" height="80" fill="#fffdf8" stroke="#d7d0c4"/>
+  <text x="76" y="436" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1c1a16">Demo fixture: architecture_external_model.png</text>
+  <text x="76" y="460" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5f584e">Expected proposal: CREATE Model-B, SUPERSEDE D-MODEL-01, residency validation</text>
+</svg>

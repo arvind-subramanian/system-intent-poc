@@ -1,0 +1,21 @@
+{
+  "match": {
+    "normalized_contains": "standup notes: no change to document size assumptions or architecture"
+  },
+  "label": "Scenario 3 — no structural change",
+  "observations": [
+    {
+      "observation_type": "STATEMENT",
+      "summary": "Team standup mentioned document processing but did not assert a new workload profile or architecture change.",
+      "confidence": 0.88,
+      "structured_payload": {
+        "topic": "process_note",
+        "intent_delta": false
+      }
+    }
+  ],
+  "operation_drafts": [],
+  "uncertainties": [
+    "No System Intent change identified — note is process context only."
+  ]
+}

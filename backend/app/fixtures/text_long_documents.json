@@ -1,0 +1,31 @@
+{
+  "match": {
+    "normalized_contains": "documents can contain up to 100 pages"
+  },
+  "label": "Scenario 1 — document-size assumption",
+  "observations": [
+    {
+      "observation_type": "STATEMENT",
+      "summary": "Expected enterprise documents may contain up to 100 pages.",
+      "confidence": 0.96,
+      "structured_payload": {
+        "topic": "document_size",
+        "max_pages": 100
+      }
+    }
+  ],
+  "operation_drafts": [
+    {
+      "operation_type": "UPDATE_ENTITY",
+      "target_entity_key": "A-DOCSIZE-01",
+      "payload": {
+        "attributes.max_pages": {
+          "old": 10,
+          "new": 100
+        }
+      },
+      "reason": "The observation changes the expected document-size profile."
+    }
+  ],
+  "uncertainties": []
+}
