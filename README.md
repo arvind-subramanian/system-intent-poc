@@ -10,6 +10,11 @@ Research prototype / proof of concept — not a production product.
 
 ## Demo
 
+
+https://github.com/user-attachments/assets/31a3d71b-0d08-4a2e-a1da-e9e3ed0f24fe
+
+
+
 - **Video:** TODO(editor): add YouTube/Vimeo (or GitHub Release) link for the demo recording. Prefer a short clip in **Fixture** mode (no API key).
 - More screenshots: [graph baseline](docs/images/graph-baseline.png) · [pipeline](docs/images/pipeline-and-settings.png)
 
