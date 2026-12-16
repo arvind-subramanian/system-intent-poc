@@ -2,7 +2,7 @@
 
 **A runnable demonstration of controlled engineering agents:** multimodal artifacts are interpreted at the boundary; structured System Intent stays at the center; humans gate every baseline change.
 
-Research prototype / proof of concept — not a production product.
+Research prototype / proof of concept
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
@@ -15,8 +15,8 @@ https://github.com/user-attachments/assets/31a3d71b-0d08-4a2e-a1da-e9e3ed0f24fe
 
 
 
-- **Video:** TODO(editor): add YouTube/Vimeo (or GitHub Release) link for the demo recording. Prefer a short clip in **Fixture** mode (no API key).
-- More screenshots: [graph baseline](docs/images/graph-baseline.png) · [pipeline](docs/images/pipeline-and-settings.png)
+
+
 
 ## Try it
 
